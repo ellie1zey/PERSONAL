@@ -1,0 +1,451 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-image: url("img/image-1.png"); /* Change to .svg or .jpg if your file uses a different extension */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.MAIN {
+  background-color: transparent;
+  width: 1440px;
+  height: 1024px;
+  position: relative;
+  margin: 0 auto;
+  zoom: 0.62;
+}
+
+.MAIN .image {
+  display: none;
+}
+
+
+.MAIN .group {
+  position: absolute;
+  top: calc(50.00% - 361px);
+  left: calc(50.00% - 605px);
+  width: 1220px;
+  height: 789px;
+}
+
+.MAIN .rectangle {
+  top: calc(50.00% - 394px);
+  left: calc(50.00% - 610px);
+  width: 1205px;
+  height: 763px;
+  background-color: #ffeffa;
+  position: absolute;
+  border: 3px solid;
+  border-color: #000000;
+}
+
+.MAIN .line {
+  position: absolute;
+  top: 110px;
+  left: 3px;
+  width: 1199px;
+  height: 3px;
+}
+
+.MAIN .div {
+  position: absolute;
+  top: calc(50.00% - 369px);
+  left: calc(50.00% - 569px);
+  width: 1126px;
+  height: 70px;
+}
+
+.MAIN .text-wrapper {
+  position: absolute;
+  top: calc(50.00% - 25px);
+  left: calc(50.00% - 138px);
+  -webkit-text-stroke: 0.5px #000000;
+  font-family: "Pixelify Sans";
+  font-weight: 400;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.MAIN .img {
+  position: absolute;
+  top: 0;
+  left: -2px;
+  width: 393px;
+  height: 70px;
+}
+
+.MAIN .group-2 {
+  position: absolute;
+  top: 0;
+  left: 732px;
+  width: 393px;
+  height: 70px;
+}
+
+.MAIN .group-3 {
+  position: absolute;
+  top: calc(50.00% + 112px);
+  left: calc(50.00% - 144px);
+  width: 290px;
+  height: 100px;
+}
+
+.MAIN .rectangle-2 {
+  top: calc(50.00% - 50px);
+  left: calc(50.00% - 145px);
+  width: 288px;
+  height: 100px;
+  background-color: #f5d5ed;
+  position: absolute;
+  border: 3px solid;
+  border-color: #000000;
+}
+
+.MAIN .text-wrapper-2 {
+  position: absolute;
+  top: calc(50.00% - 30px);
+  left: calc(50.00% - 58px);
+  -webkit-text-stroke: 0.5px #000000;
+  font-family: "Pixelify Sans";
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.MAIN .group-4 {
+  position: absolute;
+  top: calc(50.00% - 70px);
+  left: calc(50.00% - 203px);
+  width: 411px;
+  height: 77px;
+}
+
+.MAIN .text-wrapper-3 {
+  position: absolute;
+  top: calc(50.00% - 39px);
+  left: calc(50.00% - 78px);
+  -webkit-text-stroke: 0.5px #000000;
+  font-family: "Pixelify Sans";
+  font-weight: 400;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.MAIN .text-wrapper-4 {
+  left: calc(50.00% - 206px);
+  position: absolute;
+  top: calc(50.00% - 39px);
+  -webkit-text-stroke: 0.5px #000000;
+  font-family: "Pixelify Sans";
+  font-weight: 400;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.MAIN .text-wrapper-5 {
+  left: calc(50.00% + 160px);
+  position: absolute;
+  top: calc(50.00% - 39px);
+  -webkit-text-stroke: 0.5px #000000;
+  font-family: "Pixelify Sans";
+  font-weight: 400;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.MAIN .group-5 {
+  position: absolute;
+  top: 634px;
+  left: 299px;
+  width: 241px;
+  height: 146px;
+}
+
+.MAIN .group-6 {
+  position: absolute;
+  top: 643px;
+  left: 558px;
+  width: 241px;
+  height: 146px;
+}
+
+.MAIN .group-7 {
+  position: absolute;
+  top: 631px;
+  left: 841px;
+  width: 241px;
+  height: 146px;
+}
+
+.MAIN .group-8 {
+  position: absolute;
+  top: 619px;
+  left: 1124px;
+  width: 96px;
+  height: 107px;
+}
+
+.MAIN .group-9 {
+  position: absolute;
+  width: 517px;
+  height: 58px;
+  top: 661px;
+  left: 347px;
+}
+
+.MAIN .group-10 {
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 258px);
+  width: 248px;
+  height: 58px;
+}
+
+.MAIN .image-vectorized {
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 124px);
+  width: 58px;
+  height: 58px;
+}
+
+.MAIN .vector {
+  position: absolute;
+  width: 77.78%;
+  height: 77.77%;
+  top: 22.23%;
+  left: 22.22%;
+}
+
+.MAIN .vector-2 {
+  position: absolute;
+  width: 33.45%;
+  height: 33.41%;
+  top: 66.59%;
+  left: 66.55%;
+}
+
+.MAIN .vector-3 {
+  position: absolute;
+  width: 77.75%;
+  height: 33.41%;
+  top: 66.59%;
+  left: 22.25%;
+}
+
+.MAIN .vector-4 {
+  position: absolute;
+  width: 33.45%;
+  height: 77.74%;
+  top: 22.26%;
+  left: 66.55%;
+}
+
+.MAIN .vector-5 {
+  position: absolute;
+  width: 77.76%;
+  height: 77.76%;
+  top: 22.24%;
+  left: 22.24%;
+}
+
+.MAIN .text-wrapper-6 {
+  position: absolute;
+  top: calc(50.00% - 24px);
+  left: calc(50.00% - 56px);
+  -webkit-text-stroke: 0.5px #8a5a7e;
+  font-family: "Pixelify Sans";
+  font-weight: 400;
+  color: #8a5a7e;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.MAIN .group-11 {
+  position: absolute;
+  top: 5px;
+  left: calc(50.00% + 36px);
+  width: 224px;
+  height: 48px;
+}
+
+.MAIN .image-vectorized-2 {
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 112px);
+  width: 45px;
+  height: 45px;
+}
+
+.MAIN .vector-6 {
+  position: absolute;
+  width: 93.74%;
+  height: 93.73%;
+  top: 6.27%;
+  left: 6.26%;
+}
+
+.MAIN .vector-7 {
+  position: absolute;
+  width: 53.08%;
+  height: 81.23%;
+  top: 18.77%;
+  left: 46.92%;
+}
+
+.MAIN .vector-8 {
+  position: absolute;
+  width: 81.24%;
+  height: 40.60%;
+  top: 59.40%;
+  left: 18.76%;
+}
+
+.MAIN .vector-9 {
+  position: absolute;
+  width: 81.23%;
+  height: 56.26%;
+  top: 43.74%;
+  left: 18.77%;
+}
+
+.MAIN .vector-10 {
+  position: absolute;
+  width: 31.24%;
+  height: 34.35%;
+  top: 65.65%;
+  left: 68.76%;
+}
+
+.MAIN .vector-11 {
+  position: absolute;
+  width: 31.24%;
+  height: 53.11%;
+  top: 46.89%;
+  left: 68.76%;
+}
+
+.MAIN .vector-12 {
+  position: absolute;
+  width: 31.25%;
+  height: 40.60%;
+  top: 59.40%;
+  left: 68.75%;
+}
+
+.MAIN .text-wrapper-7 {
+  position: absolute;
+  top: calc(50.00% - 24px);
+  left: calc(50.00% - 48px);
+  -webkit-text-stroke: 0.5px #8a5a7e;
+  font-family: "Pixelify Sans";
+  font-weight: 400;
+  color: #8a5a7e;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.MAIN .group-12 {
+  position: absolute;
+  top: 634px;
+  left: 28px;
+  width: 241px;
+  height: 146px;
+}
+
+.MAIN .group-13 {
+  position: absolute;
+  width: 240px;
+  height: 50px;
+  top: 130px;
+  left: 20px;
+}
+
+.MAIN .group-14 {
+  position: absolute;
+  width: 100.13%;
+  height: 103.00%;
+  top: -3.00%;
+  left: 0;
+}
+
+.MAIN .group-15 {
+  position: absolute;
+  top: 15px;
+  left: 258px;
+  width: 856px;
+  height: 21px;
+  display: flex;
+  flex-direction: column;
+}
+
+.MAIN .line-2 {
+  margin-left: 6px;
+  width: 850.01px;
+  height: 3px;
+  margin-top: -3px;
+}
+
+.MAIN .line-3 {
+  width: 850.01px;
+  height: 3px;
+  margin-top: 6.5px;
+}
+
+.MAIN .line-4 {
+  margin-left: 6px;
+  width: 850.01px;
+  height: 3px;
+  margin-top: 8px;
+}
+
+.MAIN .line-5 {
+  position: absolute;
+  top: 756px;
+  left: 593px;
+  width: 281px;
+  height: 3px;
+}
+
+.MAIN .line-6 {
+  position: absolute;
+  top: 759px;
+  left: 600px;
+  width: 275px;
+  height: 3px;
+}
+
+.MAIN .line-7 {
+  position: absolute;
+  top: 668px;
+  left: 869px;
+  width: 3px;
+  height: 88px;
+}
+
+.MAIN .line-8 {
+  position: absolute;
+  top: 673px;
+  left: 872px;
+  width: 3px;
+  height: 88px;
+}
